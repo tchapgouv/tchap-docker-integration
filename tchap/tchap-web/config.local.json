@@ -12,7 +12,6 @@
     {
         "base_url": "https://matrix.tchapgouv.com",
         "server_name": "Tchap gouv 1"
-
     }
     ],
     "disable_custom_urls": false,
@@ -30,8 +29,7 @@
         "feature_new_room_decoration_ui": true,
         "feature_rust_crypto": true,
         "feature_latex_maths": true,
-        "feature_group_calls": true,
-        "feature_new_room_list": false
+        "feature_group_calls": true
     },
     "feedback": {
         "existing_issues_url": "https://github.com/tchapgouv/tchap-web-v4/issues?q=is%3Aopen+is%3Aissue+sort%3Areactions-%2B1-desc",
@@ -86,7 +84,9 @@
         "show_once": false
     },
     "desktop_builds": {
-        "available": false
+        "available": true,
+        "logo": "themes/tchap/img/logos/tchap-logo.svg",
+        "url": "https://docs.numerique.gouv.fr/docs/426927c4-68e5-4a68-9ad8-b6678d688d1d/"
     },
     "mobile_builds": {
         "ios": "https://apps.apple.com/us/app/tchap/id1446253779",
@@ -111,11 +111,10 @@
         "feature_audio_call": ["*"],
         "feature_video_call": ["*"],
         "feature_video_group_call": ["*"],
-        "feature_screenshare_call": ["*"]
-    },
-    "tchap_mas_flow": {
-        "isActive": true,
-        "temp_activate_login_legacy_during_MAS_migration": true
+        "feature_screenshare_call": ["*"],
+        "feature_ec_websocket_check": ["agent.pm.tchap.gouv.fr"],
+        "feature_red_list": ["*"],
+        "feature_qrcode_login": ["*"]
     },
     "map_style_url": "https://openmaptiles.geo.data.gouv.fr/styles/osm-bright/style.json",
     "element_call": {
@@ -126,5 +125,7 @@
     "posthog": {
         "project_api_key": "phc_FFa4pkvmuWjF9nZOMmYJWUXMibuYnCnPyf3DqPGZs4L",
         "api_host": "https://posthogdev.tchap.incubateur.net"
-    }
+    },
+    "logout_redirect_url": "#/welcome",
+    "custom_translations_url": "modules/tchap-translations/tchap_translations.json",
 }
