@@ -21,6 +21,7 @@ Then:
 # Or if running on localhost with mkcert:
 source .env; sudo sh -c "echo 127.0.0.1 $DOMAINS >> /etc/hosts"
 
+# If you have podman installed and working, it will use it by default
 ./start_tchap.sh
 # go to https://element.tchapgouv.com on your domain.
 ```
@@ -78,3 +79,11 @@ For instance for mas, you need to use the configuration file `data/mas/config.ya
 ## Mailhog
 
 you can access mailpit at this url : https://mail.tchapgouv.com:8025
+
+## Admin command 
+- Exemple of admin command that can be used
+
+```bash
+# To register a user
+podman compose -f compose.yml -f compose-tchap-additional-services.yml exec mas-tchap mas-cli -c /data/config.yaml manage register-user
+```
